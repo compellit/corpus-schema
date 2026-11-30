@@ -218,7 +218,7 @@
               <sch:assert test="@type = ('referencia', 'medio', 'xénero', 'variedade', 'canle')">Unexpected term/@type value.</sch:assert>
             </sch:rule>
             <sch:rule context="tei:idno[@type]">
-              <sch:assert test="@type = ('wikidata', 'URL', 'tilg')">Unexpected idno/@type value.</sch:assert>
+              <sch:assert test="@type = ('wikidata', 'viaf', 'URL', 'tilg')">Unexpected idno/@type value.</sch:assert>
             </sch:rule>
             <sch:rule context="tei:idno[@cert]">
               <sch:assert test="@cert = 'high' or (number(@cert) = number(@cert) and number(@cert) &gt;= 0 and number(@cert) &lt;= 1)">idno/@cert must be "high" or a number between 0 and 1.</sch:assert>
