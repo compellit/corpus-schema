@@ -1,0 +1,38 @@
+{
+  "title": "TEI Schema for the COMPEL Project",
+  "description": "<p>TEI customization (ODD and generated RelaxNG schema with Schematron rules) for the corpora of the COMPEL project: Galician and Spanish poetry with prosodic annotations (meter, enjambment, rhyme, stanza types).</p>",
+  "creators": [
+    {
+      "name": "Ruiz Fabo, Pablo",
+      "affiliation": "CiTIUS, Universidade de Santiago de Compostela",
+      "orcid": "0000-0002-4349-4835"
+    },
+    {
+      "name": "COMPEL Project"
+    }
+  ],
+  "upload_type": "software",
+  "keywords": [
+    "TEI",
+    "ODD",
+    "schema",
+    "poetry",
+    "Galician",
+    "Spanish",
+    "prosody"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22251987",
+      "relation": "isRequiredBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101149659"
+    }
+  ]
+}
